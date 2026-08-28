@@ -1,0 +1,17 @@
+.private-backup
+.env*
+.vercel
+dist
+node_modules
+output
+reports
+tmp
+
+# Never upload local client, payment, domain, or diagnostic artifacts.
+Wacha_AI_*.pdf
+receipt-*.png
+namecheap-order-*.pdf
+membership.png
+dnsRecords.png
+error.*
+screenshoterror.*
